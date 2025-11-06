@@ -1,6 +1,8 @@
 package org.firstinspires.ftc.teamcode.subsystems.example;
 
+import com.qualcomm.robotcore.hardware.CRServoImpl;
 import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import org.firstinspires.ftc.teamcode.utils.LookupTable.Pair;
 
@@ -8,7 +10,8 @@ import java.util.List;
 
 public class SmartShooterConstants {
     // Note - any changes to these constants will require recalibration!
-    public static final String MOTOR_NAME = "shooter";
+    public static final String MOTOR_NAME = "motor1";
+    public static final String MOTOR_NAME2 = "shooter2";
     public static final DcMotor.ZeroPowerBehavior ZERO_POWER_BEHAVIOR = DcMotor.ZeroPowerBehavior.BRAKE;
     public static final DcMotorSimple.Direction MOTOR_DIRECTION = DcMotorSimple.Direction.REVERSE;
     public static final double VELOCITY_P = 1.0;
