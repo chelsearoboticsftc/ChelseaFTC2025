@@ -60,7 +60,7 @@ import java.util.Locale;
  */
 
 @TeleOp(name = "Utility: Camera Frame Capture", group = "Utility")
-
+@Disabled
 public class UtilityCameraFrameCapture_tem extends LinearOpMode
 {
     /*
@@ -76,7 +76,7 @@ public class UtilityCameraFrameCapture_tem extends LinearOpMode
     int frameCount;
     long capReqTime;
 
-    @Override
+
     public void runOpMode()
     {
         VisionPortal portal;
